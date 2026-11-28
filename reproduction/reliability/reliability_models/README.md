@@ -46,6 +46,22 @@ The script evaluates the deployed Extra Trees model, ensemble standard deviation
 
 The script writes label-free risk scores for the 1,420 Test15 pairs before reading the measurements. It then regenerates the Spearman ranking (Table S32), ET error quartiles (Table S33), and 46 screening panels (Tables S34–S36). The `method_name` column in the ranking and risk-score exports matches the labels in Table S32. Compare the output with the [published Test15 CSV files](../../../results/reliability/).
 
+## Supplemental Test15 risk comparisons
+
+Run from the package root with NumPy, pandas, and SciPy. Both scripts read the frozen ET evaluation for 1,420 Test15 pairs and 4,435 property records.
+
+```bash
+python reproduction/reliability/test15_ranking/01_baseline_comparison.py --output-dir results/reliability_reproduction/test15_supplement
+python reproduction/reliability/test15_ranking/02_bootstrap_ci.py --output-dir results/reliability_reproduction/test15_supplement
+```
+
+- [01_baseline_comparison.py](../test15_ranking/01_baseline_comparison.py) computes Spearman correlations between each risk score and the observed absolute error for each property. It weights the four property correlations by their sample counts where the correlations are defined. See `baseline_comparison_test15.csv` and `baseline_summary_table.csv`.
+- [02_bootstrap_ci.py](../test15_ranking/02_bootstrap_ci.py) estimates how much ET improves the weighted Spearman correlation over each baseline. It resamples records with replacement within each property 1,000 times, using the same draws and properties for ET and the baseline. See `bootstrap_ci_test15.csv` for ET-minus-baseline differences, percentile 95% confidence intervals, and replicate counts. The metadata records the seed and sampling procedure.
+
+For example, ET exceeded ensemble prediction standard deviation by 0.300 weighted Spearman units, with a 95% bootstrap interval of 0.274 to 0.322 on Test15. A positive difference favors ET.
+
+The supplementary comparisons include solvent similarity, mean same-scaffold historical error, and a mean rank across three features within Test15. ESI Table S32 uses a four-feature percentile score calibrated on Calibration85.
+
 ## Recorded Test15 results
 
 Test15 contains 1,420 canonical solute–solvent pairs and 4,435 property records (1,411 absorption, 1,273 emission, 930 PLQY, and 821 log₁₀ ε). Its pairs are disjoint from Calibration85 and the FLAIR deployment training and validation data.
