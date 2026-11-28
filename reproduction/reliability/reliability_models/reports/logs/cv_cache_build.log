@@ -1,0 +1,8 @@
+[RF] using selected 32-feature scheme; dropped=['base_prediction_fold_range', 'calibration_same_scaffold_solvent_count', 'calibration_same_scaffold_solvent_mean_abs_error']
+Prepared CV fold 1/5
+Prepared CV fold 2/5
+Prepared CV fold 3/5
+Prepared CV fold 4/5
+Prepared CV fold 5/5
+calibration rows = 20103
+folds = 5 | rows = [20103, 20103, 20103, 20103, 20103]

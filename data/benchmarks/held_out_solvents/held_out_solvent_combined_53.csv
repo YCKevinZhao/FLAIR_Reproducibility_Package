@@ -1,0 +1,54 @@
+﻿source_row_id,smiles,solvent,abs,emi,plqy,e/m-1cm-1,source,source_row,em
+0,CCCCCCCCCCCCCCCCN(CCCCCCCCCCCCCCCC)c1ccc(C=Cc2cc[n+](Cc3cc(C[n+]4ccc(C=Cc5ccc(N(CCCCCCCCCCCCCCCC)CCCCCCCCCCCCCCCC)cc5)cc4)cc(C[n+]4ccc(C=Cc5ccc(N(CCCCCCCCCCCCCCCC)CCCCCCCCCCCCCCCC)cc5)cc4)c3)cc2)cc1,Cc1ccc(C)cc1,483.0,556.0,,57000.01894260618,42-record CSV,0,4.755875
+1,COC(=O)C(Cc1ccc2oc(-c3ccc(N(C)c4ccccc4)cc3)nc2c1)NC(=O)OC(C)(C)C,CCCCCCCO,351.0989397,482.509047,0.21,,42-record CSV,1,
+2,COC(=O)C(Cc1ccc2oc(-c3ccc(N(C)c4ccccc4)cc3)nc2c1)NC(=O)OC(C)(C)C,CCC(C)CC,339.99728,401.9938897,0.97,,42-record CSV,2,
+3,COC(=O)C(Cc1ccc2oc(-c3ccc(N(C)C)cc3)nc2c1)NC(=O)OC(C)(C)C,CCCCCCCO,345.697791,396.4949843,1.0,,42-record CSV,3,
+4,COC(=O)C(Cc1ccc2oc(-c3ccc(N(C)C)cc3)nc2c1)NC(=O)OC(C)(C)C,CCC(C)CC,333.000333,374.5037825,0.92,,42-record CSV,4,
+5,COC(=O)C(Cc1ccc2oc(-c3ccc(Nc4ccccc4)cc3)nc2c1)NC(=O)OC(C)(C)C,CCCCCCCO,359.5053207,434.4992396,0.5,,42-record CSV,5,
+6,COC(=O)C(Cc1ccc2oc(-c3ccc(Nc4ccccc4)cc3)nc2c1)NC(=O)OC(C)(C)C,CCC(C)CC,339.3051031,382.9803531,1.0,,42-record CSV,6,
+7,COC(=O)C(Cc1ccc2oc(-c3ccc(-n4c5ccccc5c5ccccc54)cc3)nc2c1)NC(=O)OC(C)(C)C,CCCCCCCO,342.5,422.0,0.65,,42-record CSV,7,
+8,COC(=O)C(Cc1ccc2oc(-c3ccc4c(c3)c3ccccc3n4-c3ccccc3)nc2c1)NC(=O)OC(C)(C)C,CCCCCCCO,328.3,383.0,1.0,,42-record CSV,8,
+9,COC(=O)C(Cc1ccc2oc(-c3ccc4c(c3)c3ccccc3n4-c3ccccc3)nc2c1)NC(=O)OC(C)(C)C,CCC(C)CC,324.4,372.5,0.59,,42-record CSV,9,
+10,COc1ccc(C2=C3C(C)=CC(C)=[N+]3[B-](F)(F)n3c(C=Cc4ccc(N(C)C)cc4)cc(C)c32)cc1,CCC#N,598.0,710.0,0.19,,42-record CSV,10,
+11,Oc1cccc(N=Cc2ccccc2Oc2ccccc2)c1,CCCCCCCO,325.0,410.0,,,42-record CSV,11,
+12,Oc1ccc(N=Cc2ccccc2Oc2ccccc2)cc1,CCCCCCCO,348.0,413.0,,,42-record CSV,12,
+13,Oc1ccccc1N=Cc1ccccc1Oc1ccccc1,CCCCCCCO,354.0,410.0,,,42-record CSV,13,
+14,Oc1ccccc1C=NN=Cc1ccccc1O,CCCCCCCCCCCCCCCC,363.0,581.4,0.005,,42-record CSV,14,
+15,O=c1c(Nc2ccccc2)c([O-])c1=[NH+]c1ccccc1,CN1CCCC1=O,393.0,495.0,0.005,1900.001745796931,42-record CSV,15,3.278754
+16,CC1=CC(C)=[N+]2C1=C(c1ccc(N(C)C)cc1)c1c(C)cc(C)n1[B-]2(F)F,CC(=O)C(C)(C)C,496.0,511.0,0.015,,42-record CSV,16,
+17,CC1=[N+]2C(=C(c3ccc(N(C)C)cc3)c3ccc(C)n3[B-]2(F)F)C=C1,CC(=O)C(C)(C)C,505.0,512.0,0.024,,42-record CSV,17,
+18,CC1=CC(C)=[N+]2C1=C(c1ccc(N3CCCCC3)cc1)c1c(C)cc(C)n1[B-]2(F)F,CC(=O)C(C)(C)C,496.0,516.0,0.024,,42-record CSV,18,
+19,CC1=[N+]2C(=C(c3ccc(N4CCCCC4)cc3)c3ccc(C)n3[B-]2(F)F)C=C1,CC(=O)C(C)(C)C,506.0,523.0,0.004,,42-record CSV,19,
+20,CC1=CC(C)=[N+]2C1=C(c1ccc(N3CCOCC3)cc1)c1c(C)cc(C)n1[B-]2(F)F,CC(=O)C(C)(C)C,495.0,520.0,0.063,,42-record CSV,20,
+21,CC1=[N+]2C(=C(c3ccc(N4CCOCC4)cc3)c3ccc(C)n3[B-]2(F)F)C=C1,CC(=O)C(C)(C)C,506.0,530.0,0.002,,42-record CSV,21,
+22,CCCCCCCCCCCCCCCCN(CCCCCCCCCCCCCCCC)c1ccc(/C=C/c2cc[n+](Cc3cc(C[n+]4ccc(/C=C/c5ccc(N(CCCCCCCCCCCCCCCC)CCCCCCCCCCCCCCCC)cc5)cc4)cc(C[n+]4ccc(/C=C/c5ccc(N(CCCCCCCCCCCCCCCC)CCCCCCCCCCCCCCCC)cc5)cc4)c3)cc2)cc1,Cc1ccc(C)cc1,483.0,556.0,,57000.01894260618,42-record CSV,22,4.755875
+23,COc1ccc(C2=C3C(C)=CC(C)=[N+]3[B-](F)(F)n3c(/C=C/c4ccc(N(C)C)cc4)cc(C)c32)cc1,CCC#N,598.0,710.0,0.19,,42-record CSV,23,
+24,O=C1NC(c2ccccc2)=C2C(=O)NC(c3ccccc3)=C12,CN1CCCC1=O,504.0,,,33000.00456839753,42-record CSV,24,4.518514
+25,O=C1NC(c2cccc(C(F)(F)F)c2)=C2C(=O)NC(c3cccc(C(F)(F)F)c3)=C12,CN1CCCC1=O,509.0,,,21499.97723162348,42-record CSV,25,4.332438
+26,O=C1NC(c2cccc(Cl)c2)=C2C(=O)NC(c3cccc(Cl)c3)=C12,CN1CCCC1=O,512.0,,,27000.014662192003,42-record CSV,26,4.431364
+27,O=C1NC(c2ccc(Br)cc2)=C2C(=O)NC(c3ccc(Br)cc3)=C12,CN1CCCC1=O,515.0,,,34999.996425790276,42-record CSV,27,4.544068
+28,CN(C)c1ccc(C2=C3C(=O)NC(c4ccc(N(C)C)cc4)=C3C(=O)N2)cc1,CN1CCCC1=O,554.0,,,81500.07342415718,42-record CSV,28,4.911158
+29,CCN(CCO)c1ccc(N=Nc2ccc([N+](=O)[O-])cc2)cc1,CN1CCCC1=O,508.0,,,,42-record CSV,29,
+30,O=C1NC(c2ccc(Cl)cc2)=C2C(=O)NC(c3ccc(Cl)cc3)=C12,CN1CCCC1=O,516.0,,,,42-record CSV,30,
+31,CCC(=O)N1C(=O)C2=C(c3ccc(Cl)cc3)NC(=O)C2=C1c1ccc(Cl)cc1,CN1CCCC1=O,461.0,,,,42-record CSV,31,
+32,O=C1NC(c2ccc(Cl)cc2)=C2C(=O)N(c3ccc([N+](=O)[O-])cc3[N+](=O)[O-])C(c3ccc(Cl)cc3)=C12,CN1CCCC1=O,476.0,,,,42-record CSV,32,
+33,O=C(/C=C/c1ccccc1)c1ccc(O)cc1,CCCCCCCO,336.0,403.0,,,42-record CSV,33,
+34,O=C(/C=C/c1ccccc1)c1ccc([N+](=O)[O-])cc1,CCCCCCCO,310.0,411.0,,,42-record CSV,34,
+35,O=C(/C=C/c1ccc([N+](=O)[O-])cc1)c1ccc(O)cc1,CCCCCCCO,335.0,427.0,,,42-record CSV,35,
+36,CCCCCCCCOc1ccc(C(=O)Oc2ccc(CCCCC)cc2)cc1,CCCCCCCO,269.0,,,,42-record CSV,36,
+37,C(#Cc1nc(-c2ccccc2)c(-c2ccccc2)[nH]1)c1ccccn1,CCC#N,,394.0,0.35,,42-record CSV,37,
+38,N#Cc1[nH]c(C#Cc2ccccn2)nc1-c1ccccc1,CCC#N,,410.0,0.29,,42-record CSV,38,
+39,COc1ccc(-c2nc(C#Cc3ccccn3)[nH]c2-c2ccccc2)cc1,CCC#N,,400.0,0.6,,42-record CSV,39,
+40,COc1ccc(-c2nc(C#Cc3ccccn3)[nH]c2C#N)cc1,CCC#N,,412.0,0.14,,42-record CSV,40,
+41,CC(c1ccc(COCc2ccc3ccc4cccc5ccc2c3c45)cc1)C(C)c1ccc(COCc2ccc3ccc4cccc5ccc2c3c45)cc1,OCCOCCO,343.0,,,,42-record CSV,41,
+42,COc1ccsc1-c1ccc(-c2ccc(-c3sccc3OC)s2)s1,CCCCCCCCCCCCCC,409.0,483.0,,32500.0,11 FluoDB-Lite records,41,4.511883360978874
+43,CCCCCCCCCCCCN1C(=O)c2ccc3c4ccc5c6c(ccc(c7ccc(c2c37)C1=O)c64)C(=O)OC5=O,CN1CCCC1=O,509.0,,,,11 FluoDB-Lite records,72,
+44,CCCCCCCCCCc1cc(-c2cc(CCCCCCCCCC)c(-c3cccs3)s2)sc1-c1cccs1,CCC(C)C,,,0.1599999964237213,,11 FluoDB-Lite records,83,
+45,CCCCCCCCCCc1cc(-c2cc(CCCCCCCCCC)c(-c3cccs3)s2)sc1-c1cccs1,CCCCCCCCCCCCCC,380.0,481.0,,26000.0,11 FluoDB-Lite records,90,4.414973347970818
+46,CCCc1ccc(-c2ccc3c(c2O)C(=O)c2ccc(-c4ccc(CCC)cc4)c(O)c2C3=O)cc1,Cc1ccc(C)cc1,,,,20400.0,11 FluoDB-Lite records,93,4.309630167425898
+47,Nc1ccc2nc(-c3ccc(-c4cccs4)s3)cc(-c3ccccc3)c2c1,CN1CCCC1=O,420.0,,,3800.0,11 FluoDB-Lite records,101,3.57978359661681
+48,Cc1ccsc1-c1ccc(-c2ccc(-c3sccc3C)s2)s1,CCC(C)C,,,0.1899999976158142,,11 FluoDB-Lite records,112,
+49,N#Cc1ccc(N=Nc2ccc(N)cc2N)cc1,CN1CCCC1=O,262.0,,,,11 FluoDB-Lite records,114,
+50,COc1ccsc1-c1ccc(-c2ccc(-c3sccc3OC)s2)s1,CCC(C)C,,,0.25,,11 FluoDB-Lite records,117,
+51,Cc1ccsc1-c1ccc(-c2ccc(-c3sccc3C)s2)s1,CCCCCCCCCCCCCC,382.0,473.0,,22700.0,11 FluoDB-Lite records,130,4.3560258571931225
+52,CC(=O)Oc1nc(-c2ccc(N=C(C)O)cc2)c2ccccc2c1Cc1ccccc1,Cc1ccc(C)cc1,,,,11200.0,11 FluoDB-Lite records,141,4.049218022670182

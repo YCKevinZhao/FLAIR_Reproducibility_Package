@@ -1,0 +1,33 @@
+method,property,n,spearman,method_name
+Baseline_0_Full_ET,abs,1411,0.78222309394265066,0. Full Extra Trees (ET)
+Baseline_0_Full_ET,em,821,0.55346905611271857,0. Full Extra Trees (ET)
+Baseline_0_Full_ET,emi,1273,0.76311028109576573,0. Full Extra Trees (ET)
+Baseline_0_Full_ET,plqy,930,0.73570518340217139,0. Full Extra Trees (ET)
+Baseline_1_Ensemble_SD,abs,1411,0.42559995920700378,1. Ensemble standard deviation
+Baseline_1_Ensemble_SD,em,821,0.28997113122531071,1. Ensemble standard deviation
+Baseline_1_Ensemble_SD,emi,1273,0.41979047275924353,1. Ensemble standard deviation
+Baseline_1_Ensemble_SD,plqy,930,0.54902206929326691,1. Ensemble standard deviation
+Baseline_2_Chemical_Distance,abs,1411,0.42719031061719726,2. Chemical distance
+Baseline_2_Chemical_Distance,em,821,0.22679259365611923,2. Chemical distance
+Baseline_2_Chemical_Distance,emi,1273,0.34939665385302615,2. Chemical distance
+Baseline_2_Chemical_Distance,plqy,930,0.2812891193997395,2. Chemical distance
+Baseline_3_Equal_Weight,abs,1411,0.62378464854842786,3. Equal-weight score
+Baseline_3_Equal_Weight,em,821,0.44876435220314365,3. Equal-weight score
+Baseline_3_Equal_Weight,emi,1273,0.6091872624451321,3. Equal-weight score
+Baseline_3_Equal_Weight,plqy,930,0.59485010348160605,3. Equal-weight score
+Ablation_5_No_Similarity,abs,1411,0.76646981135434789,5. ET without chemical similarity
+Ablation_5_No_Similarity,em,821,0.518836870063625,5. ET without chemical similarity
+Ablation_5_No_Similarity,emi,1273,0.74303229660048897,5. ET without chemical similarity
+Ablation_5_No_Similarity,plqy,930,0.73025258328690157,5. ET without chemical similarity
+Ablation_6_No_Scaffold,abs,1411,0.77506407652044307,6. ET without scaffold coverage
+Ablation_6_No_Scaffold,em,821,0.55225549635405147,6. ET without scaffold coverage
+Ablation_6_No_Scaffold,emi,1273,0.76005929742301781,6. ET without scaffold coverage
+Ablation_6_No_Scaffold,plqy,930,0.73579344282190828,6. ET without scaffold coverage
+Ablation_7_No_Dispersion,abs,1411,0.76847932583841205,7. ET without ensemble dispersion
+Ablation_7_No_Dispersion,em,821,0.54252750798187588,7. ET without ensemble dispersion
+Ablation_7_No_Dispersion,emi,1273,0.75010165688296371,7. ET without ensemble dispersion
+Ablation_7_No_Dispersion,plqy,930,0.72468428814119579,7. ET without ensemble dispersion
+Ablation_8_No_History,abs,1411,0.6609998137113009,8. ET without historical errors
+Ablation_8_No_History,em,821,0.43286117899008952,8. ET without historical errors
+Ablation_8_No_History,emi,1273,0.6324207026365477,8. ET without historical errors
+Ablation_8_No_History,plqy,930,0.67455129666641267,8. ET without historical errors

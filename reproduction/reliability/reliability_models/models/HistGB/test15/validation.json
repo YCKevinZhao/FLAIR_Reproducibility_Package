@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "family": "histgb",
+  "n_random_trials": 100,
+  "cv_method": "5-fold canonical-solute-solvent GroupKFold within Calibration85",
+  "selection_metric": "sample-count-weighted pooled OOF Spearman",
+  "test15_used_for_hpo_selection": false,
+  "test_labels_loaded_after_prediction_freeze": true,
+  "n_features": 32,
+  "selected_trial_id": 97,
+  "selected_params": {
+    "l2_regularization": 0.0428971479130507,
+    "learning_rate": 0.05829580326618355,
+    "loss": "squared_error",
+    "max_bins": 127,
+    "max_depth": 8,
+    "max_iter": 200,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 50
+  },
+  "weighted_cv_spearman": 0.5620811958200234,
+  "weighted_cv_r2": 0.3003906795913824,
+  "weighted_test15_spearman": 0.6949910470960743,
+  "weighted_test15_r2": 0.4118985786042663,
+  "weighted_test15_mae": 10.907681776562383,
+  "weighted_test15_rmse": 21.69077062838585,
+  "model_path": "reproduction/reliability/reliability_models/models/HistGB/HistGB_trial97.pkl",
+  "model_sha256": "b813b881459d8e267a8273d241d035c05340c03234b131b637dbe16781e0bbc3",
+  "label_free_prediction_sha256": "ebd5a99e40d25c6b71f7663fa008694e691ca5ca626ed33d46c050c1298d47d6",
+  "test15_pairs": 1420,
+  "test15_property_records": 4435,
+  "evaluation_basis": "Frozen predictions restricted to the canonical Test15 evaluation pairs."
+}

@@ -1,0 +1,25 @@
+Run from the package root:
+
+python reproduction/main_model/check_generated_splits.py
+python reproduction/main_model/01_train_main_model.py --check
+python reproduction/main_model/run_main_model_ablations.py --check
+python reproduction/reliability/02_extract_reliability_features.py --check
+python reproduction/reliability/03_train_reliability_model.py --check
+python scripts/04_predict_single.py --check
+python scripts/04_predict_single.py --smiles CCO --solvent O --json
+
+The split check validates the bundled deployment row IDs and fixed five-fold assignment.
+The ET training check validates the frozen Reliability inputs. The prediction command builds
+the deployment cache on first use and returns four properties with ET pre_AE estimates.
+
+Default checkpoint: models/reliability_model/ET_trial52.pkl
+Archived ET evaluation: reproduction/reliability/reliability_models/models/ET/test15/validation.json
+For CSV-to-checkpoint verification, read floating-point features with pandas
+float_precision="round_trip" to preserve the saved thresholds and inputs.
+
+See reproduction/reliability/reliability_models/README.md for the four comparator input checks.
+
+In a Python 3.11 CPU environment with scikit-learn 1.9.0, run:
+python reproduction/reliability/04_reproduce_test15_tables.py --output-dir results/reliability_test15_reproduction
+
+Compare risk scores, ranking, quartiles, and screening counts with the matching CSVs in results/reliability.

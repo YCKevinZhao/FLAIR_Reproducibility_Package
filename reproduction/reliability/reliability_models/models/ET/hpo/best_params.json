@@ -1,0 +1,40 @@
+{
+  "family": "extratrees",
+  "selection_rule": "highest pooled 5-fold sample-count-weighted validation Spearman; ties use lower trial_id",
+  "test15_used_for_hpo_selection": false,
+  "n_random_trials": 100,
+  "best_by_spearman": {
+    "trial_id": 52,
+    "config_id": "e4b829f833025f29",
+    "params": {
+      "criterion": "squared_error",
+      "max_depth": 10,
+      "max_features": "0.75",
+      "max_samples": 1.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 4,
+      "n_estimators": 300
+    },
+    "weighted_val_spearman": 0.653783998875835,
+    "weighted_val_r2": 0.33568869763721243,
+    "weighted_val_mae": 9.654113810291939,
+    "weighted_val_rmse": 19.386102406095
+  },
+  "best_by_r2": {
+    "trial_id": 2,
+    "config_id": "1a4ff59587bd3487",
+    "params": {
+      "criterion": "squared_error",
+      "max_depth": 6,
+      "max_features": "1.0",
+      "max_samples": 0.75,
+      "min_samples_leaf": 2,
+      "min_samples_split": 20,
+      "n_estimators": 120
+    },
+    "weighted_val_spearman": 0.6407741738811271,
+    "weighted_val_r2": 0.3404540111134185,
+    "weighted_val_mae": 9.92467262403434,
+    "weighted_val_rmse": 19.202083241225218
+  }
+}
