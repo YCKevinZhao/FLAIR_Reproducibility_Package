@@ -1,9 +1,0 @@
-cff-version: 1.2.0
-message: "If you use this package, please cite the associated FLAIR manuscript."
-title: "FLAIR reproducibility package (MLP-only Reliability)"
-type: software
-version: "5"
-date-released: 2026-10-13
-authors:
-  - name: "Authors of the associated FLAIR manuscript"
-abstract: "Code, fixed data splits, trained main models, and Log-MLP Reliability training, inference, and evaluation workflows for the FLAIR manuscript."
