@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "family": "extratrees",
+  "n_random_trials": 100,
+  "cv_method": "5-fold canonical-solute-solvent GroupKFold within Calibration85",
+  "selection_metric": "sample-count-weighted pooled OOF Spearman",
+  "test15_used_for_hpo_selection": false,
+  "test_labels_loaded_after_prediction_freeze": true,
+  "n_features": 32,
+  "selected_trial_id": 52,
+  "selected_params": {
+    "criterion": "squared_error",
+    "max_depth": 10,
+    "max_features": "0.75",
+    "max_samples": 1.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 4,
+    "n_estimators": 300
+  },
+  "weighted_cv_spearman": 0.653783998875835,
+  "weighted_cv_r2": 0.33568869763721243,
+  "weighted_test15_spearman": 0.7246358712560431,
+  "weighted_test15_r2": 0.46776791367016046,
+  "weighted_test15_mae": 10.416573131523682,
+  "weighted_test15_rmse": 20.585547407388987,
+  "model_path": "models/reliability_model/ET_trial52.pkl",
+  "model_sha256": "3902c3354d4f5dff990ad045928321743056a0ccea086308f5836e7c3a659f10",
+  "label_free_prediction_sha256": "65a28b8a1fcd1fc5b5429b450b54f1cc806155a900a5e071f976716f614fa024",
+  "test15_pairs": 1420,
+  "test15_property_records": 4435,
+  "evaluation_basis": "Frozen predictions restricted to the canonical Test15 evaluation pairs."
+}

@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+/data/cache/
+/results/ablation_training/
+/results/intermediate/
+/results/reliability_et_reproduction/
+/results/reliability_reproduction/

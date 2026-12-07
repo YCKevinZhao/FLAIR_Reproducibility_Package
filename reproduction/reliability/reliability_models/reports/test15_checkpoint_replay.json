@@ -1,0 +1,63 @@
+{
+  "test15_pairs": 1420,
+  "test15_property_records": 4435,
+  "comparison": "Independent checkpoint predictions compared with frozen prediction values.",
+  "published_metrics": "Metrics use archived predictions for the retained Test15 records.",
+  "checkpoints": {
+    "ET": {
+      "checkpoint": "models/reliability_model/ET_trial52.pkl",
+      "trial": 52,
+      "sha256": "3902c3354d4f5dff990ad045928321743056a0ccea086308f5836e7c3a659f10",
+      "archive_max_abs_diff_by_property": {
+        "plqy": 0.0,
+        "emi": 0.0,
+        "em": 0.0,
+        "abs": 0.0
+      }
+    },
+    "HistGB": {
+      "checkpoint": "reproduction/reliability/reliability_models/models/HistGB/HistGB_trial97.pkl",
+      "trial": 97,
+      "sha256": "b813b881459d8e267a8273d241d035c05340c03234b131b637dbe16781e0bbc3",
+      "archive_max_abs_diff_by_property": {
+        "plqy": 0.0,
+        "emi": 0.0,
+        "em": 0.0,
+        "abs": 0.0
+      }
+    },
+    "MLP": {
+      "checkpoint": "reproduction/reliability/reliability_models/models/MLP/MLP_seed42_trial34.pt",
+      "trial": 34,
+      "sha256": "d5e8fd54f1dd81f4cfe49382cd074f3b8b7eb4bc7e99ad34849ef6222542f815",
+      "archive_max_abs_diff_by_property": {
+        "plqy": 1.3577284030397152e-07,
+        "emi": 0.00036422729908736073,
+        "em": 1.4218085975237216e-07,
+        "abs": 0.0003105382510284471
+      }
+    },
+    "RF": {
+      "checkpoint": "reproduction/reliability/reliability_models/models/RF/RF_trial40.pkl",
+      "trial": 40,
+      "sha256": "6f8e354330aa27656e30783ff25be8033b122fa4ece4a385799b8084df58a58c",
+      "archive_max_abs_diff_by_property": {
+        "plqy": 0.0,
+        "emi": 0.0,
+        "em": 0.0,
+        "abs": 0.0
+      }
+    },
+    "XGBoost": {
+      "checkpoint": "reproduction/reliability/reliability_models/models/XGBoost/XGBoost_trial68.pkl",
+      "trial": 68,
+      "sha256": "426c3ec23798ba3a8e016d8862c400bd0c5c6139013902cfdfed10c7924b4e40",
+      "archive_max_abs_diff_by_property": {
+        "plqy": 0.0,
+        "emi": 0.0,
+        "em": 0.0,
+        "abs": 0.0
+      }
+    }
+  }
+}

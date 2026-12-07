@@ -1,0 +1,47 @@
+Third-party notices and other assets
+
+FluoDB-Lite (version 1)
+The FluoDB-Lite source dataset was deposited by Zhu et al. under the
+Creative Commons Attribution 4.0 International licence. The FLAIR tables
+derived from this source were curated and transformed as described in
+Section 1.1 of the Supplementary Information. Other benchmark sources are
+identified in data/README.md and in the relevant tables.
+Source: https://doi.org/10.6084/m9.figshare.26317933.v1
+Licence: https://creativecommons.org/licenses/by/4.0/
+
+MORE
+Code derived from the MORE repository is attributed to the upstream project.
+The pretrained MORE checkpoint is not included in this package.
+The upstream licence notice follows.
+Source: https://github.com/IT-fatica/MORE
+
+MIT License
+
+Copyright (c) 2024 IT-it
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+FLAIR author-owned materials
+Original FLAIR code, software documentation, data, results, and trained model
+weights in this package are licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0), to the extent the FLAIR authors own the rights:
+https://creativecommons.org/licenses/by/4.0/
+This licence does not override third-party rights or licences. Source-specific
+attribution and conditions continue to apply to third-party materials and
+derived data. See LICENSE for the FLAIR licence notice.

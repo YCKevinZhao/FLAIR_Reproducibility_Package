@@ -1,0 +1,44 @@
+{
+  "family": "xgb",
+  "selection_rule": "highest pooled 5-fold sample-count-weighted validation Spearman; ties use lower trial_id",
+  "test15_used_for_hpo_selection": false,
+  "n_random_trials": 100,
+  "best_by_spearman": {
+    "trial_id": 68,
+    "config_id": "b5cd591fbc5aad82",
+    "params": {
+      "colsample_bytree": 0.964838871876879,
+      "gamma": 1.9376125221882983,
+      "learning_rate": 0.09340676127185539,
+      "max_depth": 10,
+      "min_child_weight": 1.0485516345031138,
+      "n_estimators": 100,
+      "reg_alpha": 1.7668906948537466,
+      "reg_lambda": 18.698374085115077,
+      "subsample": 0.6230769410758751
+    },
+    "weighted_val_spearman": 0.5619012043149764,
+    "weighted_val_r2": 0.3256199121041839,
+    "weighted_val_mae": 10.89619302363018,
+    "weighted_val_rmse": 19.166649861923233
+  },
+  "best_by_r2": {
+    "trial_id": 94,
+    "config_id": "f9b7f2dbf5c875bc",
+    "params": {
+      "colsample_bytree": 0.6698962119120663,
+      "gamma": 0.020889325848401086,
+      "learning_rate": 0.03052193958161226,
+      "max_depth": 2,
+      "min_child_weight": 2.439625515393102,
+      "n_estimators": 300,
+      "reg_alpha": 7.047629055295355e-08,
+      "reg_lambda": 0.001098329975445318,
+      "subsample": 0.8811858120327789
+    },
+    "weighted_val_spearman": 0.5391321264096757,
+    "weighted_val_r2": 0.32670145269103784,
+    "weighted_val_mae": 11.926698636868139,
+    "weighted_val_rmse": 19.328063700209835
+  }
+}

@@ -1,0 +1,80 @@
+cff-version: 1.2.0
+message: If you use this package, please cite the associated FLAIR manuscript.
+title: FLAIR reproducibility package
+type: software
+version: '7'
+authors:
+- given-names: Dan
+  family-names: Wu
+  affiliation: International College of Pharmaceutical Innovation, Soochow University and Department of Chemistry,
+    RCSI
+- given-names: Yuecheng
+  family-names: Zhao
+  affiliation: International College of Pharmaceutical Innovation, Soochow University and School of Pharmacy
+    and Biomolecular Sciences, RCSI
+- given-names: Chennuo
+  family-names: Zhang
+  affiliation: International College of Pharmaceutical Innovation, Soochow University and School of Pharmacy
+    and Biomolecular Sciences, RCSI
+- given-names: Yao
+  family-names: He
+  affiliation: International College of Pharmaceutical Innovation, Soochow University and School of Pharmacy
+    and Biomolecular Sciences, RCSI
+- given-names: Jingxi
+  family-names: Ji
+  affiliation: International College of Pharmaceutical Innovation, Soochow University and School of Pharmacy
+    and Biomolecular Sciences, RCSI
+- given-names: Yuding
+  family-names: Zhang
+  affiliation: International College of Pharmaceutical Innovation, Soochow University
+- given-names: Chuansheng
+  family-names: Wu
+  affiliation: School of Future Science and Engineering, Soochow University
+- given-names: Zihan
+  family-names: Zhang
+  affiliation: International College of Pharmaceutical Innovation, Soochow University and School of Pharmacy
+    and Biomolecular Sciences, RCSI
+abstract: Code, fixed data splits, trained main models, and Extra Trees Reliability training, inference, and
+  evaluation workflows for the FLAIR manuscript.
+contact:
+- given-names: Dan
+  family-names: Wu
+  affiliation: International College of Pharmaceutical Innovation, Soochow University and Department of Chemistry,
+    RCSI
+  email: danwu@suda.edu.cn
+preferred-citation:
+  type: article
+  title: 'FLAIR: Photophysical Property Prediction and Error-Risk Assessment under Distribution Shift'
+  authors:
+  - given-names: Yuecheng
+    family-names: Zhao
+    affiliation: International College of Pharmaceutical Innovation, Soochow University and School of Pharmacy
+      and Biomolecular Sciences, RCSI
+  - given-names: Chennuo
+    family-names: Zhang
+    affiliation: International College of Pharmaceutical Innovation, Soochow University and School of Pharmacy
+      and Biomolecular Sciences, RCSI
+  - given-names: Yao
+    family-names: He
+    affiliation: International College of Pharmaceutical Innovation, Soochow University and School of Pharmacy
+      and Biomolecular Sciences, RCSI
+  - given-names: Jingxi
+    family-names: Ji
+    affiliation: International College of Pharmaceutical Innovation, Soochow University and School of Pharmacy
+      and Biomolecular Sciences, RCSI
+  - given-names: Yuding
+    family-names: Zhang
+    affiliation: International College of Pharmaceutical Innovation, Soochow University
+  - given-names: Chuansheng
+    family-names: Wu
+    affiliation: School of Future Science and Engineering, Soochow University
+  - given-names: Zihan
+    family-names: Zhang
+    affiliation: International College of Pharmaceutical Innovation, Soochow University and School of Pharmacy
+      and Biomolecular Sciences, RCSI
+  - given-names: Dan
+    family-names: Wu
+    affiliation: International College of Pharmaceutical Innovation, Soochow University and Department of Chemistry,
+      RCSI
+  journal: Digital Discovery
+  status: submitted
