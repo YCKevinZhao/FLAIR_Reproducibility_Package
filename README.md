@@ -48,16 +48,8 @@ Use the [reproduction guide](reproduction/README.md) for main-model training, ar
 - `data/` contains the candidate pool, fixed splits, benchmarks, and a prediction-input template. The original FluoDB-Lite source table is not included; obtain it from [Figshare](https://doi.org/10.6084/m9.figshare.26317933.v1).
 - `models/` contains the five deployment checkpoints, the ten development checkpoints, and the default ET checkpoint. The upstream pretrained encoder is downloaded separately.
 - `results/` contains indexed result tables and receives experiment outputs.
-- `scripts/` contains the inference and release entry points and compatibility launchers.
+- `scripts/` contains the inference entry point and compatibility launchers.
 - `environment/`, `docs/`, and `tests/` contain setup instructions, supporting documentation, and [validation commands](tests/VALIDATION.txt).
-
-## Build a release
-
-```bash
-python scripts/05_build_release_package.py --destination_parent PATH --name FLAIR-reproducibility-package-v7
-```
-
-The builder excludes generated deployment caches and writes a SHA-256 manifest and ZIP checksum. Checkpoint metadata may retain original training paths. The current workflow resolves package inputs relative to the package root.
 
 ## Licensing and citation
 
